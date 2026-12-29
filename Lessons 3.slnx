@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Calculator/Calculator.csproj" />
+  <Project Path="Home-work/Home-work.csproj" />
+  <Project Path="Lessons 3/Lessons 3.csproj" />
+  <Project Path="Login/Login.csproj" />
+  <Project Path="Week days/Week days.csproj" />
+</Solution>
